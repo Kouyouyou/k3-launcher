@@ -1,0 +1,66 @@
+# Changelog
+
+All notable player-facing changes to **K3 Launcher** are documented here.
+For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
+
+## [1.0.4] — 2026-12-21
+*Event Countdowns, Editable Presets, Stable Audio & 23 Languages*
+
+- **Events, Presets & Friends** — Live 2h Event countdown popup, direct Preset editing & full account picker when joining friends.
+- **Discord & Unified Remote** — Clickable Discord/Website Rich Presence buttons & unified Remote settings card with mobile install guide.
+- **Startup, Setup & RAM** — Centered startup window, simpler no-admin setup, faster Trim RAM & auto-refreshing Game Home.
+- **Cleaner Interface** — Simplified Auto Clicker & Presets toolbar, cleaner Profile & account creation, plus full 23-language translations.
+- **Fixes** — Fixed drag-and-drop account reordering, stable Main-only audio after teleports & Hum/Matcha Accept button contrast.
+
+- Installer: [`K3Launcher-Setup-1.0.4.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe)
+- SHA-256: `79f5b88e1a0b2f8eade7d82cf4738a4b421d91f16f132a3d2d6d2c0d8c0cafe3`
+
+---
+
+## [1.0.3] — 2026-12-19
+*Events, Bell Popups, Mobile Remote & Audio Controls*
+
+- **Notifications, Events & Invites** — Redesigned feed with top bell popups, upcoming Events reminders, live Friend Chat invites & Roblox Replay.
+- **Badges, Audio & Controls** — Clickable Profile badges, mute/0–10 audio bar, Roblox Home launch, cursor lock & Auto Clicker ON/OFF.
+- **Mobile Remote & Discord Sync** — Unified Discord login, Remote settings tab with QR code & mobile launch with live Events.
+- **Hum, Matcha & Previews** — Refreshed Hum & Matcha Paper preview cards, clearer launch toasts, Pro Processor Saver & PIN warnings.
+- **Fixes** — Fixed instant invite alerts, live player counts, Invisible Preview sizing, Security popups, game trailers & window sizes.
+
+- SHA-256: `1e2a60ebc242a2ba778d2fba3bd35be252f4c75ccfc2e27a8e03ac8b21bd5755`
+
+---
+
+## [1.0.2] — 2026-12-17
+*Auto Clicker, Theme Picker & Smoother Experience*
+
+- **Built-in Auto Clicker** — Free & Pro, up to 20 CPS, fixed (X, Y) pick, presets, Roblox auto-pause & Mouse4/Mouse5 hotkeys.
+- **Theme Picker & Smoother Transitions** — First-launch theme preview + fluid GPU theme switching.
+- **Quick Launch Friends Dropdown** — Search & join Main Account friends sorted by live status.
+- **Startup Update & Pro Setup** — Auto update popup on launch + Pro options setup right after activation.
+- **Fixes** — Invisible Mode Preview thumbnail fix, modal slider focus & Matcha Paper Patch Notes header.
+
+- SHA-256: `7b11d919cdd1ec201b782b3c56b4737fafebd34696d536d87bdc0da5df5889dd`
+
+---
+
+## [1.0.1] — 2026-12-17
+*Cut-Paper Themes, Invisible Preview & Lighter Installer*
+
+- **New Themes** — Hum & Matcha Paper cut-paper themes.
+- **Patch Notes** — In-app preview & expandable window.
+- **Invisible Preview** — Redesigned UI, 0.1s LIVE & HUD overlays.
+- **45% Lighter** — Faster downloads & updates (16.3 MB).
+- **Stability** — Invisible Mode & Roblox update auto-pause fixes.
+
+- SHA-256: `f206bdcae3e59d4ca567fa446c98c02840871dc1cf1f4427351c18f60a7ee435`
+
+---
+
+## [1.0.0] — 2026-12-16
+*Initial Public Beta*
+
+- Initial public beta release of K3 Launcher for Windows 10/11 x64.
+- Multi-instance Roblox manager with local Windows DPAPI vault, Headless Preview, Anti-Kick, Server Explorer, and 23 languages.
+- Built-in secure 1-click auto-updater with SHA-256 verification.
+
+- SHA-256: `fae45449f1d37be570607f6d0246a655a23a1b0b91bac7916cfa336b4765932c`

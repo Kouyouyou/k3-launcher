@@ -1,0 +1,23 @@
+name: Feature Request
+description: Suggest an improvement or new feature for K3 Launcher
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **K3 Launcher** better? Share it below!
+  - type: textarea
+    id: idea
+    attributes:
+      label: Feature idea
+      description: Explain what you would like added or improved.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Why would this help?
+      description: Tell us how you would use it day-to-day.
+    validations:
+      required: false

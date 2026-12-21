@@ -1,0 +1,62 @@
+name: Bug Report
+description: Report a bug or visual glitch in K3 Launcher
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **K3 Launcher**!
+        **Security warning:** NEVER paste `.ROBLOSECURITY` cookies, passwords, Discord tokens, private server codes, or license keys in an issue.
+  - type: input
+    id: version
+    attributes:
+      label: K3 Launcher version
+      placeholder: e.g. 1.0.4
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11 (64-bit)
+        - Windows 10 (64-bit)
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme / Language
+      options:
+        - Default
+        - Linear Dark
+        - Hum
+        - Matcha Paper
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open K3 Launcher
+        2. Go to ...
+        3. Click ...
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Privacy check
+      options:
+        - label: I confirm I did NOT include any cookies, passwords, private server codes, or license keys.
+          required: true

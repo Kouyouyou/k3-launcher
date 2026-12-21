@@ -1,0 +1,139 @@
+<div align="center">
+
+<img src="assets/app.png" alt="K3 Launcher logo" width="88" height="88" />
+
+# K3 Launcher
+
+**Multi-account Roblox launcher for Windows built for 24/7 AFK Simulator farming.**
+
+[![Version](https://img.shields.io/badge/Version-v1.0.4-0057e7?style=flat-square)](https://k3launcher.com/download)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
+[![Size](https://img.shields.io/badge/Installer-15.5%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe)
+[![Languages](https://img.shields.io/badge/Languages-23-0057e7?style=flat-square)](https://k3launcher.com/)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/S7MWZYTCGp)
+
+[**Download v1.0.4**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/S7MWZYTCGp) · [**Français**](README.fr.md)
+
+<br />
+
+<img src="assets/banner.png" alt="K3 Launcher v1.0.4 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
+
+</div>
+
+---
+
+> **Note:** This repository is the **public showcase, documentation, and issue hub** for K3 Launcher. The desktop software is proprietary and closed-source — you can download the official installer directly from [k3launcher.com](https://k3launcher.com/download) and verify its integrity using the SHA-256 checksum below.
+
+## Official Roblox Client vs K3 Launcher
+
+| Capability | Official Roblox Client | K3 Launcher |
+| --- | --- | --- |
+| Multiple accounts at once | 1 account per PC | **Unlimited accounts in 1 click** |
+| Hidden 0-window farming | Visible windows only | **Invisible Mode** (hidden & muted, up to 3.7x lighter) |
+| Inactivity kick protection | Kicks you when idle | **Built-in Anti-Kick** |
+| Crash & disconnect recovery | Manual relaunch | **Automatic Auto-Rejoin** |
+| Built-in Auto Clicker | Not included | **Up to 20 CPS** with Roblox-only safety pause |
+| Empty low-ping servers & regroup | Manual server scrolling | **Empty server finder**, encrypted private links & **1-click Auto-Regroup** |
+| Per-account FPS, CPU & RAM caps | Global graphics slider only | **Per-account FPS, graphics, CPU, RAM & window size** |
+| Control alts from phone | PC screen required | **K3 Remote** mobile app (Launch, Instances, Live Preview, Events) |
+| Languages & themes | Standard client UI | **23 languages** (app & website) and **4 built-in themes** |
+
+## Features
+
+### Core Features (Free Beta — No Card Required)
+- **Multi-Instance:** Launch and manage multiple Roblox accounts at the same time from one clean window, with drag-and-drop reordering and editable presets.
+- **Built-in Auto Clicker:** Up to 20 CPS (50 ms minimum interval), quick presets (Fast, Natural, Hold, Slow), random timing variation, single/double/hold clicks, fixed `(X, Y)` coordinate picking, Roblox-only safety auto-pause, and a customizable global hotkey (including Mouse4/Mouse5).
+- **Fast Server Finder:** Filter low-ping empty servers, open encrypted private server links, and regroup all alts into one server in 1 click (**Auto-Regroup**).
+- **Windowed Performance Controls:** Per-account FPS cap, graphics level, window size, audio controls (mute / 0–10 / Main only), and CPU limits.
+- **Social & Profile:** Playtime statistics, live friends list, auto-add alts, clickable profile badges, upcoming **Event countdowns**, and in-app **Friends Chat**.
+- **Themes & Languages:** 4 built-in themes (*Default*, *Linear Dark*, *Hum*, *Matcha Paper*) and **23 languages** with right-to-left support for Arabic.
+- **Discord Rich Presence:** Show live K3 status with clickable Discord and Website buttons (can be turned off in Settings).
+
+### Pro Automation (Launching Soon)
+- **Invisible Mode (Headless):** Run Roblox alts hidden and muted off-screen with `0.1s` LIVE snapshots inside K3 — measured up to **3.7x lighter** on CPU and RAM than visible Roblox windows (4 sessions capped at 30 FPS; savings vary by game and PC).
+- **Anti-Kick & Auto-Rejoin:** Stops inactivity kicks and automatically reconnects instances after a crash or disconnect.
+- **RAM Limit Enforcement:** Keep memory usage under control per instance.
+- **Community Explorer:** Auto-join game groups and auto-like games across accounts.
+- **K3 Remote Mobile App:** Control your PC from iOS or Android (1-tap Launch, Instances, 5s Live Headless Preview, and Event Alerts).
+
+## Download & Verify (v1.0.4)
+
+| File | Version | Platform | Size |
+| --- | --- | --- | --- |
+| [`K3Launcher-Setup-1.0.4.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe) | `v1.0.4` (`2026-12-21`) | Windows 10 / 11 (64-bit) | `15.5 MB` (no admin required) |
+
+**SHA-256 Checksum:**
+```text
+79f5b88e1a0b2f8eade7d82cf4738a4b421d91f16f132a3d2d6d2c0d8c0cafe3
+```
+
+Verify the downloaded installer in PowerShell:
+```powershell
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.4.exe" -Algorithm SHA256).Hash.ToLower()
+```
+
+> **Windows SmartScreen notice:** Beta installers are not yet commercially code-signed, so Windows may display a SmartScreen prompt. Confirm the SHA-256 hash matches above, then click **More info → Run anyway**.
+
+## Security & Privacy
+
+- **Local-first vault:** Account sessions (`.ROBLOSECURITY` cookies), credentials, and private server links stay strictly on your PC, encrypted with **Windows DPAPI** and an optional 4–8 digit PIN lock.
+- **No injection:** Uses the official Roblox client directly — never injects code, reads game memory, or modifies Roblox client files.
+- **No ads, no telemetry:** Free local usage sends no personal data to our servers (only anonymous update checks).
+- **Verified updates:** Built-in 1-click auto-updater checks every release with SHA-256 verification.
+
+Full details: [Privacy Policy](https://k3launcher.com/privacy) · [Terms of Service](https://k3launcher.com/terms) · [Security Policy](SECURITY.md)
+
+## Latest Release — v1.0.4 (`2026-12-21`)
+
+- **Events, Presets & Friends** — Live 2h Event countdown popup, direct Preset editing & full account picker when joining friends.
+- **Discord & Unified Remote** — Clickable Discord/Website Rich Presence buttons & unified Remote settings card with mobile install guide.
+- **Startup, Setup & RAM** — Centered startup window, simpler no-admin setup, faster Trim RAM & auto-refreshing Game Home.
+- **Cleaner Interface** — Simplified Auto Clicker & Presets toolbar, cleaner Profile & account creation, plus full 23-language translations.
+- **Fixes** — Fixed drag-and-drop account reordering, stable Main-only audio after teleports & Hum/Matcha Accept button contrast.
+
+See the full release history in [CHANGELOG.md](CHANGELOG.md) or on [k3launcher.com/changelog](https://k3launcher.com/changelog).
+
+## Supported Languages (23)
+
+English · Français · Português · Español · Deutsch · Italiano · Nederlands · Polski · Русский · Türkçe · 简体中文 · 粵語 · 日本語 · 한국어 · Bahasa Indonesia · Tiếng Việt · ไทย · ភាສາខ្មែរ · ລາວ · Bahasa Melayu · မြန်မာ · Tagalog · العربية (RTL)
+
+## FAQ
+
+<details>
+<summary><b>Is K3 Launcher free?</b></summary>
+
+Yes. Core multi-account launching, the built-in Auto Clicker, server finder, Friends Chat, themes, and windowed performance controls are free today with no card required. Pro automation features (Invisible Mode, Anti-Kick, Auto-Rejoin, Community Explorer, K3 Remote) will be offered via a Pro subscription launching soon.
+</details>
+
+<details>
+<summary><b>Do you collect or see my Roblox cookies or passwords?</b></summary>
+
+No. All saved Roblox sessions, credentials, and private server links are stored locally on your PC and encrypted with Windows DPAPI. They are never uploaded to our servers.
+</details>
+
+<details>
+<summary><b>Does K3 Launcher require administrator rights to install?</b></summary>
+
+No. Starting with v1.0.4, the Windows installer runs directly without admin elevation.
+</details>
+
+<details>
+<summary><b>Where can I report a bug or request a feature?</b></summary>
+
+Open an issue on this repository using the [Issue Templates](.github/ISSUE_TEMPLATE/) or join our [Official Discord Server](https://discord.gg/S7MWZYTCGp) for fast community and AI-assisted support (`K3 Assistant`). **Never post cookies, passwords, or license keys publicly.**
+</details>
+
+## Links & Legal
+
+- Website: [https://k3launcher.com](https://k3launcher.com/) ([Français](https://k3launcher.com/fr/))
+- Multi-Instance Guide: [EN](https://k3launcher.com/multi-instance-roblox) · [FR](https://k3launcher.com/fr/multi-instance-roblox) · [ES](https://k3launcher.com/es/multi-instance-roblox) · [PT-BR](https://k3launcher.com/pt/multi-instance-roblox)
+- Download Page: [https://k3launcher.com/download](https://k3launcher.com/download)
+- Patch Notes: [https://k3launcher.com/changelog](https://k3launcher.com/changelog)
+- Community & Support: [Official Discord Server](https://discord.gg/S7MWZYTCGp)
+- Legal: [Privacy Policy](https://k3launcher.com/privacy) · [Terms of Service](https://k3launcher.com/terms) · [License Notice](LICENSE)
+
+---
+
+<div align="center">
+<sub>K3 Launcher is an independent desktop application made in France. Not affiliated with, endorsed by, or sponsored by Roblox Corporation or Discord Inc.</sub>
+</div>
