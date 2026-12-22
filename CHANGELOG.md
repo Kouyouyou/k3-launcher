@@ -3,6 +3,21 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.0.5] — 2026-12-22
+*Friends Profiles, Game Details Picker, Volume Sync & Mobile Fixes*
+
+- **Friends Profile & Copy** — Click a friend's name to view their profile or @username to copy it.
+- **Favorite Games Details** — Click any Favorite Game in Profile to open its Game Details modal.
+- **Game Details Launch Picker** — Launching from Game Details now opens the full account and launch options picker.
+- **Friend Last Seen (Main)** — Tracks and shows offline friends' last seen time for your Main Account.
+- **In-Game Volume Sync** — Roblox's in-game volume bar now matches your 0–10 launcher volume cleanly.
+- **Mobile Main Friends** — Fixed the Main Account friends list staying empty or resetting on mobile.
+
+- Installer: [`K3Launcher-Setup-1.0.5.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe)
+- SHA-256: `a7537f459c63142a5e2bd0ed891921ee8214d78c133fe5a016c773c4d0b23465`
+
+---
+
 ## [1.0.4] — 2026-12-21
 *Event Countdowns, Editable Presets, Stable Audio & 23 Languages*
 

@@ -6,17 +6,17 @@
 
 **Launcher Roblox multi-comptes pour Windows conçu pour le farm AFK Simulator 24h/24.**
 
-[![Version](https://img.shields.io/badge/Version-v1.0.4-0057e7?style=flat-square)](https://k3launcher.com/download)
+[![Version](https://img.shields.io/badge/Version-v1.0.5-0057e7?style=flat-square)](https://k3launcher.com/download)
 [![Plateforme](https://img.shields.io/badge/Plateforme-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
-[![Taille](https://img.shields.io/badge/Installateur-15.5%20Mo-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe)
+[![Taille](https://img.shields.io/badge/Installateur-15.5%20Mo-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe)
 [![Langues](https://img.shields.io/badge/Langues-23-0057e7?style=flat-square)](https://k3launcher.com/fr/)
-[![Discord](https://img.shields.io/badge/Discord-Rejoindre-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/S7MWZYTCGp)
+[![Discord](https://img.shields.io/badge/Discord-Rejoindre-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UMWckf6YMG)
 
-[**Télécharger v1.0.4**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe) · [**Site officiel**](https://k3launcher.com/fr/) · [**Notes de patch**](https://k3launcher.com/fr/changelog) · [**Discord**](https://discord.gg/S7MWZYTCGp) · [**English**](README.md)
+[**Télécharger v1.0.5**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe) · [**Site officiel**](https://k3launcher.com/fr/) · [**Notes de patch**](https://k3launcher.com/fr/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG) · [**English**](README.md)
 
 <br />
 
-<img src="assets/banner.png" alt="Aperçu K3 Launcher v1.0.4 — Mode Invisible, 4 thèmes, K3 Remote" width="100%" />
+<img src="assets/banner.png" alt="Aperçu K3 Launcher v1.0.5 — Mode Invisible, 4 thèmes, K3 Remote" width="100%" />
 
 </div>
 
@@ -56,20 +56,20 @@
 - **Explorateur de communautés :** Rejoindre automatiquement des groupes et aimer des jeux sur vos comptes.
 - **Application mobile K3 Remote :** Contrôlez votre PC depuis iOS ou Android (lancement en 1 tap, Instances, Aperçu Headless en direct 5 s et alertes Événements).
 
-## Téléchargement & vérification (v1.0.4)
+## Téléchargement & vérification (v1.0.5)
 
 | Fichier | Version | Plateforme | Taille |
 | --- | --- | --- | --- |
-| [`K3Launcher-Setup-1.0.4.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe) | `v1.0.4` (`2026-12-21`) | Windows 10 / 11 (64 bits) | `15,5 Mo` (sans droits admin) |
+| [`K3Launcher-Setup-1.0.5.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe) | `v1.0.5` (`2026-12-22`) | Windows 10 / 11 (64 bits) | `15,5 Mo` (sans droits admin) |
 
 **Empreinte SHA-256 :**
 ```text
-79f5b88e1a0b2f8eade7d82cf4738a4b421d91f16f132a3d2d6d2c0d8c0cafe3
+a7537f459c63142a5e2bd0ed891921ee8214d78c133fe5a016c773c4d0b23465
 ```
 
 Vérifiez l'installateur téléchargé avec PowerShell :
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.4.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.5.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 > **Note Windows SmartScreen :** Les installateurs bêta ne sont pas encore signés commercialement ; Windows peut afficher un avertissement SmartScreen. Vérifiez que l'empreinte SHA-256 correspond ci-dessus, puis cliquez sur **Informations complémentaires → Exécuter quand même**.
@@ -83,13 +83,14 @@ Vérifiez l'installateur téléchargé avec PowerShell :
 
 Détails complets : [Politique de confidentialité](https://k3launcher.com/privacy) · [Conditions d'utilisation](https://k3launcher.com/terms) · [Politique de sécurité](SECURITY.md)
 
-## Dernière version — v1.0.4 (`2026-12-21`)
+## Dernière version — v1.0.5 (`2026-12-22`)
 
-- **Événements, Préréglages & Amis** — Compte à rebours Événement 2 h avant, édition directe des Préréglages & choix de comptes pour rejoindre un ami.
-- **Discord & Remote unifié** — Boutons Discord/Site web sur Rich Presence & carte Paramètres Remote unifiée avec guide mobile.
-- **Démarrage, Setup & RAM** — Fenêtre centrée au lancement, installation directe sans admin, Trim RAM plus rapide & Accueil Jeux auto-actualisé.
-- **Interface épurée** — Auto-Clicker et barre Préréglages simplifiés, Profil & création de compte épurés et traductions complètes en 23 langues.
-- **Correctifs** — Réorganisation des comptes par glisser-déposer, son « Main uniquement » stable après téléportation & contraste Accepter Hum/Matcha.
+- **Profil & copie dans Amis** — Cliquez sur le nom d'un ami pour voir son profil ou sur @pseudo pour le copier.
+- **Détails des jeux favoris** — Cliquez sur un jeu favori dans Profil pour ouvrir sa fiche Détails du jeu.
+- **Choix de comptes dans Détails du jeu** — Lancer depuis Détails du jeu ouvre désormais la fenêtre complète de choix de comptes et d'options.
+- **Dernière connexion des amis (Main)** — Enregistre et affiche la dernière connexion hors ligne des amis du compte principal.
+- **Synchro du volume en jeu** — La barre de volume Roblox correspond désormais fidèlement au réglage 0–10 du launcher.
+- **Amis du compte principal sur mobile** — Correction de la liste d'amis du compte principal qui restait vide ou se réinitialisait sur mobile.
 
 Historique complet dans [CHANGELOG.md](CHANGELOG.md) ou sur [k3launcher.com/fr/changelog](https://k3launcher.com/fr/changelog).
 
@@ -120,7 +121,7 @@ Non. Depuis la v1.0.4, l'installateur Windows fonctionne directement sans élév
 <details>
 <summary><b>Où signaler un bug ou proposer une fonctionnalité ?</b></summary>
 
-Ouvrez une issue sur ce dépôt via les [modèles d'issues](.github/ISSUE_TEMPLATE/) ou rejoignez notre [serveur Discord officiel](https://discord.gg/S7MWZYTCGp) pour un support rapide avec la communauté et `K3 Assistant`. **Ne publiez jamais de cookies, mots de passe ou clés de licence.**
+Ouvrez une issue sur ce dépôt via les [modèles d'issues](.github/ISSUE_TEMPLATE/) ou rejoignez notre [serveur Discord officiel](https://discord.gg/UMWckf6YMG) pour un support rapide avec la communauté et `K3 Assistant`. **Ne publiez jamais de cookies, mots de passe ou clés de licence.**
 </details>
 
 ## Liens & mentions légales
@@ -129,7 +130,7 @@ Ouvrez une issue sur ce dépôt via les [modèles d'issues](.github/ISSUE_TEMPLA
 - Guide multi-instance : [FR](https://k3launcher.com/fr/multi-instance-roblox) · [EN](https://k3launcher.com/multi-instance-roblox) · [ES](https://k3launcher.com/es/multi-instance-roblox) · [PT-BR](https://k3launcher.com/pt/multi-instance-roblox)
 - Page de téléchargement : [https://k3launcher.com/download](https://k3launcher.com/download)
 - Notes de patch : [https://k3launcher.com/fr/changelog](https://k3launcher.com/fr/changelog)
-- Communauté & support : [Serveur Discord officiel](https://discord.gg/S7MWZYTCGp)
+- Communauté & support : [Serveur Discord officiel](https://discord.gg/UMWckf6YMG)
 - Mentions légales : [Politique de confidentialité](https://k3launcher.com/privacy) · [Conditions d'utilisation](https://k3launcher.com/terms) · [Licence](LICENSE)
 
 ---

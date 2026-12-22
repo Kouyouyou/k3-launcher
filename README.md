@@ -6,17 +6,17 @@
 
 **Multi-account Roblox launcher for Windows built for 24/7 AFK Simulator farming.**
 
-[![Version](https://img.shields.io/badge/Version-v1.0.4-0057e7?style=flat-square)](https://k3launcher.com/download)
+[![Version](https://img.shields.io/badge/Version-v1.0.5-0057e7?style=flat-square)](https://k3launcher.com/download)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
-[![Size](https://img.shields.io/badge/Installer-15.5%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe)
+[![Size](https://img.shields.io/badge/Installer-15.5%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe)
 [![Languages](https://img.shields.io/badge/Languages-23-0057e7?style=flat-square)](https://k3launcher.com/)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UMWckf6YMG)
 
-[**Download v1.0.4**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/S7MWZYTCGp) · [**Français**](README.fr.md)
+[**Download v1.0.5**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG) · [**Français**](README.fr.md)
 
 <br />
 
-<img src="assets/banner.png" alt="K3 Launcher v1.0.4 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
+<img src="assets/banner.png" alt="K3 Launcher v1.0.5 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
 
 </div>
 
@@ -56,20 +56,20 @@
 - **Community Explorer:** Auto-join game groups and auto-like games across accounts.
 - **K3 Remote Mobile App:** Control your PC from iOS or Android (1-tap Launch, Instances, 5s Live Headless Preview, and Event Alerts).
 
-## Download & Verify (v1.0.4)
+## Download & Verify (v1.0.5)
 
 | File | Version | Platform | Size |
 | --- | --- | --- | --- |
-| [`K3Launcher-Setup-1.0.4.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe) | `v1.0.4` (`2026-12-21`) | Windows 10 / 11 (64-bit) | `15.5 MB` (no admin required) |
+| [`K3Launcher-Setup-1.0.5.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe) | `v1.0.5` (`2026-12-22`) | Windows 10 / 11 (64-bit) | `15.5 MB` (no admin required) |
 
 **SHA-256 Checksum:**
 ```text
-79f5b88e1a0b2f8eade7d82cf4738a4b421d91f16f132a3d2d6d2c0d8c0cafe3
+a7537f459c63142a5e2bd0ed891921ee8214d78c133fe5a016c773c4d0b23465
 ```
 
 Verify the downloaded installer in PowerShell:
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.4.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.5.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 > **Windows SmartScreen notice:** Beta installers are not yet commercially code-signed, so Windows may display a SmartScreen prompt. Confirm the SHA-256 hash matches above, then click **More info → Run anyway**.
@@ -83,13 +83,14 @@ Verify the downloaded installer in PowerShell:
 
 Full details: [Privacy Policy](https://k3launcher.com/privacy) · [Terms of Service](https://k3launcher.com/terms) · [Security Policy](SECURITY.md)
 
-## Latest Release — v1.0.4 (`2026-12-21`)
+## Latest Release — v1.0.5 (`2026-12-22`)
 
-- **Events, Presets & Friends** — Live 2h Event countdown popup, direct Preset editing & full account picker when joining friends.
-- **Discord & Unified Remote** — Clickable Discord/Website Rich Presence buttons & unified Remote settings card with mobile install guide.
-- **Startup, Setup & RAM** — Centered startup window, simpler no-admin setup, faster Trim RAM & auto-refreshing Game Home.
-- **Cleaner Interface** — Simplified Auto Clicker & Presets toolbar, cleaner Profile & account creation, plus full 23-language translations.
-- **Fixes** — Fixed drag-and-drop account reordering, stable Main-only audio after teleports & Hum/Matcha Accept button contrast.
+- **Friends Profile & Copy** — Click a friend's name to view their profile or @username to copy it.
+- **Favorite Games Details** — Click any Favorite Game in Profile to open its Game Details modal.
+- **Game Details Launch Picker** — Launching from Game Details now opens the full account and launch options picker.
+- **Friend Last Seen (Main)** — Tracks and shows offline friends' last seen time for your Main Account.
+- **In-Game Volume Sync** — Roblox's in-game volume bar now matches your 0–10 launcher volume cleanly.
+- **Mobile Main Friends** — Fixed the Main Account friends list staying empty or resetting on mobile.
 
 See the full release history in [CHANGELOG.md](CHANGELOG.md) or on [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
@@ -120,7 +121,7 @@ No. Starting with v1.0.4, the Windows installer runs directly without admin elev
 <details>
 <summary><b>Where can I report a bug or request a feature?</b></summary>
 
-Open an issue on this repository using the [Issue Templates](.github/ISSUE_TEMPLATE/) or join our [Official Discord Server](https://discord.gg/S7MWZYTCGp) for fast community and AI-assisted support (`K3 Assistant`). **Never post cookies, passwords, or license keys publicly.**
+Open an issue on this repository using the [Issue Templates](.github/ISSUE_TEMPLATE/) or join our [Official Discord Server](https://discord.gg/UMWckf6YMG) for fast community and AI-assisted support (`K3 Assistant`). **Never post cookies, passwords, or license keys publicly.**
 </details>
 
 ## Links & Legal
@@ -129,7 +130,7 @@ Open an issue on this repository using the [Issue Templates](.github/ISSUE_TEMPL
 - Multi-Instance Guide: [EN](https://k3launcher.com/multi-instance-roblox) · [FR](https://k3launcher.com/fr/multi-instance-roblox) · [ES](https://k3launcher.com/es/multi-instance-roblox) · [PT-BR](https://k3launcher.com/pt/multi-instance-roblox)
 - Download Page: [https://k3launcher.com/download](https://k3launcher.com/download)
 - Patch Notes: [https://k3launcher.com/changelog](https://k3launcher.com/changelog)
-- Community & Support: [Official Discord Server](https://discord.gg/S7MWZYTCGp)
+- Community & Support: [Official Discord Server](https://discord.gg/UMWckf6YMG)
 - Legal: [Privacy Policy](https://k3launcher.com/privacy) · [Terms of Service](https://k3launcher.com/terms) · [License Notice](LICENSE)
 
 ---

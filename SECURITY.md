@@ -6,31 +6,31 @@ Only the latest public release receives security fixes and updates:
 
 | Version | Supported |
 | --- | --- |
-| `1.0.x` (latest: `1.0.4`) | Yes |
+| `1.0.x` (latest: `1.0.5`) | Yes |
 | Older builds | No — please update in K3 Launcher or from [k3launcher.com/download](https://k3launcher.com/download) |
 
 ## Verifying Downloads
 
 Only download K3 Launcher from official sources:
 - Website: [https://k3launcher.com/download](https://k3launcher.com/download)
-- Direct installer (`v1.0.4`): `https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe`
+- Direct installer (`v1.0.5`): `https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe`
 
 Always verify the SHA-256 checksum in PowerShell before running an installer:
 
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.4.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.5.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
-Expected hash for `v1.0.4`:
+Expected hash for `v1.0.5`:
 ```text
-79f5b88e1a0b2f8eade7d82cf4738a4b421d91f16f132a3d2d6d2c0d8c0cafe3
+a7537f459c63142a5e2bd0ed891921ee8214d78c133fe5a016c773c4d0b23465
 ```
 
 ## Reporting a Vulnerability
 
 **Please do not report security vulnerabilities in public GitHub issues.**
 
-Instead, contact the maintainer privately through our [Official Discord Server](https://discord.gg/S7MWZYTCGp) and ask to speak privately with staff regarding a security report.
+Instead, contact the maintainer privately through our [Official Discord Server](https://discord.gg/UMWckf6YMG) and ask to speak privately with staff regarding a security report.
 
 Please include:
 - The K3 Launcher version and Windows version
