@@ -10,7 +10,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
 [![Size](https://img.shields.io/badge/Installer-15.5%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe)
 [![Languages](https://img.shields.io/badge/Languages-23-0057e7?style=flat-square)](https://k3launcher.com/)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/S7MWZYTCGp)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UMWckf6YMG)
 
 [**Download v1.0.4**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.4.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/S7MWZYTCGp) · [**Français**](README.fr.md)
 
