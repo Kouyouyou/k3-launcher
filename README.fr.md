@@ -6,17 +6,17 @@
 
 **Launcher Roblox multi-comptes pour Windows conçu pour le farm AFK Simulator 24h/24.**
 
-[![Version](https://img.shields.io/badge/Version-v1.0.5-0057e7?style=flat-square)](https://k3launcher.com/download)
+[![Version](https://img.shields.io/badge/Version-v1.0.6-0057e7?style=flat-square)](https://k3launcher.com/download)
 [![Plateforme](https://img.shields.io/badge/Plateforme-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
-[![Taille](https://img.shields.io/badge/Installateur-15.5%20Mo-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe)
+[![Taille](https://img.shields.io/badge/Installateur-15.5%20Mo-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.6.exe)
 [![Langues](https://img.shields.io/badge/Langues-23-0057e7?style=flat-square)](https://k3launcher.com/fr/)
 [![Discord](https://img.shields.io/badge/Discord-Rejoindre-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UMWckf6YMG)
 
-[**Télécharger v1.0.5**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe) · [**Site officiel**](https://k3launcher.com/fr/) · [**Notes de patch**](https://k3launcher.com/fr/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG) · [**English**](README.md)
+[**Télécharger v1.0.6**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.6.exe) · [**Site officiel**](https://k3launcher.com/fr/) · [**Notes de patch**](https://k3launcher.com/fr/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG) · [**English**](README.md)
 
 <br />
 
-<img src="assets/banner.png" alt="Aperçu K3 Launcher v1.0.5 — Mode Invisible, 4 thèmes, K3 Remote" width="100%" />
+<img src="assets/banner.png" alt="Aperçu K3 Launcher v1.0.6 — Mode Invisible, 4 thèmes, K3 Remote" width="100%" />
 
 </div>
 
@@ -32,7 +32,7 @@
 | Farm masqué sans fenêtre | Fenêtres visibles uniquement | **Mode Invisible** (masqué & muet, jusqu'à 3,7× plus léger) |
 | Protection contre le kick d'inactivité | Expulsion en cas d'inactivité | **Anti-Kick intégré** |
 | Récupération après crash / déconnexion | Relance manuelle | **Auto-Rejoin automatique** |
-| Auto-Clicker intégré | Non inclus | **Jusqu'à 20 CPS** avec pause automatique hors Roblox |
+| Auto-Clicker intégré | Non inclus | **Jusqu'à 30 CPS** avec pause automatique hors Roblox |
 | Serveurs vides & regroupement | Défilement manuel | **Recherche serveurs vides**, liens privés chiffrés & **Auto-Regroup en 1 clic** |
 | Limites FPS, CPU & RAM par compte | Réglage graphique global | **Limites FPS, graphismes, CPU, RAM & taille de fenêtre par compte** |
 | Contrôle depuis le téléphone | Écran PC obligatoire | **App mobile K3 Remote** (Lancer, Instances, Aperçu en direct, Événements) |
@@ -42,7 +42,7 @@
 
 ### Fonctions principales (Bêta gratuite — sans carte bancaire)
 - **Multi-Instance :** Lancez et gérez plusieurs comptes Roblox en même temps depuis une seule fenêtre claire, avec réorganisation par glisser-déposer et préréglages modifiables.
-- **Auto-Clicker intégré :** Jusqu'à 20 CPS (intervalle min 50 ms), préréglages rapides (Rapide, Naturel, Maintien, Lent), variation aléatoire, clics simple/double/maintien, capture de coordonnées `(X, Y)`, pause automatique de sécurité hors Roblox et raccourci global personnalisable (Mouse4/Mouse5 inclus).
+- **Auto-Clicker intégré :** Jusqu'à 30 CPS (intervalle min 33 ms), préréglages rapides (Rapide, Naturel, Maintien, Lent), variation aléatoire, clics simple/double/maintien, capture de coordonnées `(X, Y)`, pause automatique de sécurité hors Roblox et raccourci global personnalisable (Mouse4/Mouse5 inclus).
 - **Explorateur de serveurs rapide :** Filtrez les serveurs vides à faible ping, ouvrez des liens de serveurs privés chiffrés et regroupez tous vos alts sur le même serveur en 1 clic (**Auto-Regroup**).
 - **Contrôles de performance fenêtrés :** Limite FPS par compte, niveau graphique, taille de fenêtre, gestion audio (muet / 0–10 / Main uniquement) et limites CPU.
 - **Social & Profil :** Statistiques de temps de jeu, liste d'amis en direct, ajout auto des alts, badges de profil cliquables, **comptes à rebours d'Événements** et **Chat Amis** intégré.
@@ -56,20 +56,20 @@
 - **Explorateur de communautés :** Rejoindre automatiquement des groupes et aimer des jeux sur vos comptes.
 - **Application mobile K3 Remote :** Contrôlez votre PC depuis iOS ou Android (lancement en 1 tap, Instances, Aperçu Headless en direct 5 s et alertes Événements).
 
-## Téléchargement & vérification (v1.0.5)
+## Téléchargement & vérification (v1.0.6)
 
 | Fichier | Version | Plateforme | Taille |
 | --- | --- | --- | --- |
-| [`K3Launcher-Setup-1.0.5.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.5.exe) | `v1.0.5` (`2026-12-22`) | Windows 10 / 11 (64 bits) | `15,5 Mo` (sans droits admin) |
+| [`K3Launcher-Setup-1.0.6.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.6.exe) | `v1.0.6` (`2026-12-23`) | Windows 10 / 11 (64 bits) | `15,5 Mo` (sans droits admin) |
 
 **Empreinte SHA-256 :**
 ```text
-a7537f459c63142a5e2bd0ed891921ee8214d78c133fe5a016c773c4d0b23465
+b4aa1c872934dcbecd129e7c532f4c978e0124e418fdb501ce09aaaeba3861bc
 ```
 
 Vérifiez l'installateur téléchargé avec PowerShell :
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.5.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.6.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 > **Note Windows SmartScreen :** Les installateurs bêta ne sont pas encore signés commercialement ; Windows peut afficher un avertissement SmartScreen. Vérifiez que l'empreinte SHA-256 correspond ci-dessus, puis cliquez sur **Informations complémentaires → Exécuter quand même**.
@@ -83,14 +83,14 @@ Vérifiez l'installateur téléchargé avec PowerShell :
 
 Détails complets : [Politique de confidentialité](https://k3launcher.com/privacy) · [Conditions d'utilisation](https://k3launcher.com/terms) · [Politique de sécurité](SECURITY.md)
 
-## Dernière version — v1.0.5 (`2026-12-22`)
+## Dernière version — v1.0.6 (`2026-12-23`)
 
-- **Profil & copie dans Amis** — Cliquez sur le nom d'un ami pour voir son profil ou sur @pseudo pour le copier.
-- **Détails des jeux favoris** — Cliquez sur un jeu favori dans Profil pour ouvrir sa fiche Détails du jeu.
-- **Choix de comptes dans Détails du jeu** — Lancer depuis Détails du jeu ouvre désormais la fenêtre complète de choix de comptes et d'options.
-- **Dernière connexion des amis (Main)** — Enregistre et affiche la dernière connexion hors ligne des amis du compte principal.
-- **Synchro du volume en jeu** — La barre de volume Roblox correspond désormais fidèlement au réglage 0–10 du launcher.
-- **Amis du compte principal sur mobile** — Correction de la liste d'amis du compte principal qui restait vide ou se réinitialisait sur mobile.
+- **Favoris sur l'accueil Jeux** — Vos jeux favoris s'affichent désormais en carrousel juste au-dessus de Reprendre.
+- **Graphismes Roblox & Boost** — Vraie qualité Auto / Manuel (1–10) avec redémarrage rapide, Low Graphics Boost et onglets fixes.
+- **Auto-Clicker 30 CPS** — Vitesse maximale et préréglage Rapide passés de 20 CPS à 30 CPS.
+- **Contrôle à distance épuré** — Retrait du bouton Synchroniser superflu et alignement propre du profil Discord avec Délier.
+- **Notes de patch & thème Matcha** — Titres des notes de patch en gras comme sur Discord et arrondis adoucis dans Matcha.
+- **Relance auto après mise à jour** — K3 Launcher se relance désormais automatiquement dès la fin d'une mise à jour intégrée.
 
 Historique complet dans [CHANGELOG.md](CHANGELOG.md) ou sur [k3launcher.com/fr/changelog](https://k3launcher.com/fr/changelog).
 

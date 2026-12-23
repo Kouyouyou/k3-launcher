@@ -3,6 +3,21 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.0.6] — 2026-12-23
+*Favorites Carousel, Roblox Graphics, 30 CPS & Auto-Relaunch*
+
+- **Favorites on Game Home** — Your favorite games now appear in a carousel right above Continue on Game Home.
+- **Roblox Graphics & Boost** — Real Auto / Manual (1–10) Graphics with quick restart, Low Graphics Boost & sticky tabs.
+- **30 CPS Auto Clicker** — Raised Auto Clicker max speed and Fast preset from 20 CPS to 30 CPS.
+- **Cleaner Remote Control** — Removed redundant Sync button and aligned your linked Discord profile with Unlink.
+- **Patch Notes & Matcha Polish** — Bold patch note titles like Discord and softer rounded corners in Matcha settings.
+- **Auto-Relaunch After Update** — K3 Launcher now reopens automatically right after an in-app update finishes installing.
+
+- Installer: [`K3Launcher-Setup-1.0.6.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.6.exe)
+- SHA-256: `b4aa1c872934dcbecd129e7c532f4c978e0124e418fdb501ce09aaaeba3861bc`
+
+---
+
 ## [1.0.5] — 2026-12-22
 *Friends Profiles, Game Details Picker, Volume Sync & Mobile Fixes*
 
