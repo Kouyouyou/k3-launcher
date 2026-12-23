@@ -3,6 +3,19 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.0.7] — 2026-12-23
+*Live Game Search, Instant Startup & Discord Support*
+
+- **Discord Support Button** — Added a direct Discord Support button inside Settings → License.
+- **Live Game Search** — Quick Launch, Find Server, Private Server & Community now show live game suggestions after typing 4 characters.
+- **Faster, Smoother Startup** — Removed the dark startup flash across all themes with an instant themed loading screen.
+- **Restart Now Fix** — Fixed an error when clicking Restart now after changing Graphics quality in the installed app.
+
+- Installer: [`K3Launcher-Setup-1.0.7.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.7.exe)
+- SHA-256: `b1100620784e12be61c27de53e29680ea764f04408a4179544c676088ee882b6`
+
+---
+
 ## [1.0.6] — 2026-12-23
 *Favorites Carousel, Roblox Graphics, 30 CPS & Auto-Relaunch*
 

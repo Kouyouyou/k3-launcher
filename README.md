@@ -6,17 +6,17 @@
 
 **Multi-account Roblox launcher for Windows built for 24/7 AFK Simulator farming.**
 
-[![Version](https://img.shields.io/badge/Version-v1.0.6-0057e7?style=flat-square)](https://k3launcher.com/download)
+[![Version](https://img.shields.io/badge/Version-v1.0.7-0057e7?style=flat-square)](https://k3launcher.com/download)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
-[![Size](https://img.shields.io/badge/Installer-15.5%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.6.exe)
+[![Size](https://img.shields.io/badge/Installer-15.6%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.7.exe)
 [![Languages](https://img.shields.io/badge/Languages-23-0057e7?style=flat-square)](https://k3launcher.com/)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UMWckf6YMG)
 
-[**Download v1.0.6**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.6.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
+[**Download v1.0.7**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.7.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
 
 <br />
 
-<img src="assets/banner.png" alt="K3 Launcher v1.0.6 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
+<img src="assets/banner.png" alt="K3 Launcher v1.0.7 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
 
 </div>
 
@@ -56,20 +56,20 @@
 - **Community Explorer:** Auto-join game groups and auto-like games across accounts.
 - **K3 Remote Mobile App:** Control your PC from iOS or Android (1-tap Launch, Instances, 5s Live Headless Preview, and Event Alerts).
 
-## Download & Verify (v1.0.6)
+## Download & Verify (v1.0.7)
 
 | File | Version | Platform | Size |
 | --- | --- | --- | --- |
-| [`K3Launcher-Setup-1.0.6.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.6.exe) | `v1.0.6` (`2026-12-23`) | Windows 10 / 11 (64-bit) | `15.5 MB` (no admin required) |
+| [`K3Launcher-Setup-1.0.7.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.7.exe) | `v1.0.7` (`2026-12-23`) | Windows 10 / 11 (64-bit) | `15.6 MB` (no admin required) |
 
 **SHA-256 Checksum:**
 ```text
-b4aa1c872934dcbecd129e7c532f4c978e0124e418fdb501ce09aaaeba3861bc
+b1100620784e12be61c27de53e29680ea764f04408a4179544c676088ee882b6
 ```
 
 Verify the downloaded installer in PowerShell:
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.6.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.7.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 > **Windows SmartScreen notice:** Beta installers are not yet commercially code-signed, so Windows may display a SmartScreen prompt. Confirm the SHA-256 hash matches above, then click **More info → Run anyway**.
@@ -83,14 +83,12 @@ Verify the downloaded installer in PowerShell:
 
 Full details: [Privacy Policy](https://k3launcher.com/privacy) · [Terms of Service](https://k3launcher.com/terms) · [Security Policy](SECURITY.md)
 
-## Latest Release — v1.0.6 (`2026-12-23`)
+## Latest Release — v1.0.7 (`2026-12-23`)
 
-- **Favorites on Game Home** — Your favorite games now appear in a carousel right above Continue on Game Home.
-- **Roblox Graphics & Boost** — Real Auto / Manual (1–10) Graphics with quick restart, Low Graphics Boost & sticky tabs.
-- **30 CPS Auto Clicker** — Raised Auto Clicker max speed and Fast preset from 20 CPS to 30 CPS.
-- **Cleaner Remote Control** — Removed redundant Sync button and aligned your linked Discord profile with Unlink.
-- **Patch Notes & Matcha Polish** — Bold patch note titles like Discord and softer rounded corners in Matcha settings.
-- **Auto-Relaunch After Update** — K3 Launcher now reopens automatically right after an in-app update finishes installing.
+- **Discord Support Button** — Added a direct Discord Support button inside Settings → License.
+- **Live Game Search** — Quick Launch, Find Server, Private Server & Community now show live game suggestions after typing 4 characters.
+- **Faster, Smoother Startup** — Removed the dark startup flash across all themes with an instant themed loading screen.
+- **Restart Now Fix** — Fixed an error when clicking Restart now after changing Graphics quality in the installed app.
 
 See the full release history in [CHANGELOG.md](CHANGELOG.md) or on [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
