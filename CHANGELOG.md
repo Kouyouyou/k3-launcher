@@ -3,6 +3,17 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.0.8] — 2026-12-24
+*Trial Reminder Banner & Clearer Clock Sync*
+
+- **Trial Reminder Banner** — Settings → License now warns when your 3-day trial is ending or expired, with an invite tip and Support button.
+- **Clearer Clock Sync Error** — Activation now explains how to sync Windows time and why accurate time prevents key abuse.
+
+- Installer: [`K3Launcher-Setup-1.0.8.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.8.exe)
+- SHA-256: `bae3ed624358ab968387b4029a8821472a24270e8f48ea84f44fc1453b73deaf`
+
+---
+
 ## [1.0.7] — 2026-12-23
 *Live Game Search, Instant Startup & Discord Support*
 
