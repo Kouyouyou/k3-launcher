@@ -12,7 +12,7 @@ body:
     id: version
     attributes:
       label: K3 Launcher version
-      placeholder: e.g. 1.0.8
+      placeholder: e.g. 1.0.9
     validations:
       required: true
   - type: dropdown

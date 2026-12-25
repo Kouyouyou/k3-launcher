@@ -6,17 +6,17 @@
 
 **Multi-account Roblox launcher for Windows built for 24/7 AFK Simulator farming.**
 
-[![Version](https://img.shields.io/badge/Version-v1.0.8-0057e7?style=flat-square)](https://k3launcher.com/download)
+[![Version](https://img.shields.io/badge/Version-v1.0.9-0057e7?style=flat-square)](https://k3launcher.com/download)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
-[![Size](https://img.shields.io/badge/Installer-15.6%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.8.exe)
+[![Size](https://img.shields.io/badge/Installer-15.7%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.9.exe)
 [![Languages](https://img.shields.io/badge/Languages-23-0057e7?style=flat-square)](https://k3launcher.com/)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UMWckf6YMG)
 
-[**Download v1.0.8**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.8.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
+[**Download v1.0.9**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.9.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
 
 <br />
 
-<img src="assets/banner.png" alt="K3 Launcher v1.0.8 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
+<img src="assets/banner.png" alt="K3 Launcher v1.0.9 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
 
 </div>
 
@@ -28,7 +28,7 @@
 
 | Capability | Official Roblox Client | K3 Launcher |
 | --- | --- | --- |
-| Multiple accounts at once | 1 account per PC | **Unlimited accounts in 1 click** |
+| Multiple accounts at once | 1 account per PC | **Up to 3 on Free · Unlimited with Pro** |
 | Hidden 0-window farming | Visible windows only | **Invisible Mode** (hidden & muted, up to 3.7x lighter) |
 | Inactivity kick protection | Kicks you when idle | **Built-in Anti-Kick** |
 | Crash & disconnect recovery | Manual relaunch | **Automatic Auto-Rejoin** |
@@ -56,20 +56,20 @@
 - **Community Explorer:** Auto-join game groups and auto-like games across accounts.
 - **K3 Remote Mobile App:** Control your PC from iOS or Android (1-tap Launch, Instances, 5s Live Headless Preview, and Event Alerts).
 
-## Download & Verify (v1.0.8)
+## Download & Verify (v1.0.9)
 
 | File | Version | Platform | Size |
 | --- | --- | --- | --- |
-| [`K3Launcher-Setup-1.0.8.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.8.exe) | `v1.0.8` (`2026-12-24`) | Windows 10 / 11 (64-bit) | `15.6 MB` (no admin required) |
+| [`K3Launcher-Setup-1.0.9.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.9.exe) | `v1.0.9` (`2026-12-25`) | Windows 10 / 11 (64-bit) | `15.7 MB` (no admin required) |
 
 **SHA-256 Checksum:**
 ```text
-bae3ed624358ab968387b4029a8821472a24270e8f48ea84f44fc1453b73deaf
+cdcb9fc95d531ae25e913b750d1957ded3f786017176c731635424223a8c4b6c
 ```
 
 Verify the downloaded installer in PowerShell:
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.8.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.9.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 > **Windows SmartScreen notice:** Beta installers are not yet commercially code-signed, so Windows may display a SmartScreen prompt. Confirm the SHA-256 hash matches above, then click **More info → Run anyway**.
@@ -83,10 +83,12 @@ Verify the downloaded installer in PowerShell:
 
 Full details: [Privacy Policy](https://k3launcher.com/privacy) · [Terms of Service](https://k3launcher.com/terms) · [Security Policy](SECURITY.md)
 
-## Latest Release — v1.0.8 (`2026-12-24`)
+## Latest Release — v1.0.9 (`2026-12-25`)
 
-- **Trial Reminder Banner** — Settings → License now warns when your 3-day trial is ending or expired, with an invite tip and Support button.
-- **Clearer Clock Sync Error** — Activation now explains how to sync Windows time and why accurate time prevents key abuse.
+- **Website Brand Wordmark** — K3 Launcher logo now matches the website typography with a theme-adaptive accent dot.
+- **Cleaner Startup** — Eliminated the grey flash when opening the launcher so the themed loading screen appears immediately.
+- **Clearer Windowed vs Invisible Tabs** — Distinct color-coded tabs, active badge, editing banner, and one-click switch in Settings → Instances.
+- **Free Plan Limit** — Simultaneous accounts on the Free plan are now capped at 3 (unlimited with Pro).
 
 See the full release history in [CHANGELOG.md](CHANGELOG.md) or on [k3launcher.com/changelog](https://k3launcher.com/changelog).
 

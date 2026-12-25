@@ -3,6 +3,19 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.0.9] — 2026-12-25
+*New Wordmark, Clearer Mode Tabs & Free Plan Cap*
+
+- **Website Brand Wordmark** — K3 Launcher logo now matches the website typography with a theme-adaptive accent dot.
+- **Cleaner Startup** — Eliminated the grey flash when opening the launcher so the themed loading screen appears immediately.
+- **Clearer Windowed vs Invisible Tabs** — Distinct color-coded tabs, active badge, editing banner, and one-click switch in Settings → Instances.
+- **Free Plan Limit** — Simultaneous accounts on the Free plan are now capped at 3 (unlimited with Pro).
+
+- Installer: [`K3Launcher-Setup-1.0.9.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.9.exe)
+- SHA-256: `cdcb9fc95d531ae25e913b750d1957ded3f786017176c731635424223a8c4b6c`
+
+---
+
 ## [1.0.8] — 2026-12-24
 *Trial Reminder Banner & Clearer Clock Sync*
 
