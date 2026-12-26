@@ -6,17 +6,17 @@
 
 **Multi-account Roblox launcher for Windows built for 24/7 AFK Simulator farming.**
 
-[![Version](https://img.shields.io/badge/Version-v1.0.9-0057e7?style=flat-square)](https://k3launcher.com/download)
+[![Version](https://img.shields.io/badge/Version-v1.1.0-0057e7?style=flat-square)](https://k3launcher.com/download)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
-[![Size](https://img.shields.io/badge/Installer-15.7%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.0.9.exe)
+[![Size](https://img.shields.io/badge/Installer-15.7%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.1.0.exe)
 [![Languages](https://img.shields.io/badge/Languages-23-0057e7?style=flat-square)](https://k3launcher.com/)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UMWckf6YMG)
 
-[**Download v1.0.9**](https://k3launcher.com/dl/K3Launcher-Setup-1.0.9.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
+[**Download v1.1.0**](https://k3launcher.com/dl/K3Launcher-Setup-1.1.0.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
 
 <br />
 
-<img src="assets/banner.png" alt="K3 Launcher v1.0.9 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
+<img src="assets/banner.png" alt="K3 Launcher v1.1.0 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
 
 </div>
 
@@ -56,20 +56,20 @@
 - **Community Explorer:** Auto-join game groups and auto-like games across accounts.
 - **K3 Remote Mobile App:** Control your PC from iOS or Android (1-tap Launch, Instances, 5s Live Headless Preview, and Event Alerts).
 
-## Download & Verify (v1.0.9)
+## Download & Verify (v1.1.0)
 
 | File | Version | Platform | Size |
 | --- | --- | --- | --- |
-| [`K3Launcher-Setup-1.0.9.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.0.9.exe) | `v1.0.9` (`2026-12-25`) | Windows 10 / 11 (64-bit) | `15.7 MB` (no admin required) |
+| [`K3Launcher-Setup-1.1.0.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.0.exe) | `v1.1.0` (`2026-12-26`) | Windows 10 / 11 (64-bit) | `15.7 MB` (no admin required) |
 
 **SHA-256 Checksum:**
 ```text
-cdcb9fc95d531ae25e913b750d1957ded3f786017176c731635424223a8c4b6c
+3235148443e76b79d544fbda11fabd080df833e5032779e914a2ef73252f95bc
 ```
 
 Verify the downloaded installer in PowerShell:
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.0.9.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.1.0.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 > **Windows SmartScreen notice:** Beta installers are not yet commercially code-signed, so Windows may display a SmartScreen prompt. Confirm the SHA-256 hash matches above, then click **More info → Run anyway**.
@@ -83,12 +83,13 @@ Verify the downloaded installer in PowerShell:
 
 Full details: [Privacy Policy](https://k3launcher.com/privacy) · [Terms of Service](https://k3launcher.com/terms) · [Security Policy](SECURITY.md)
 
-## Latest Release — v1.0.9 (`2026-12-25`)
+## Latest Release — v1.1.0 (`2026-12-26`)
 
-- **Website Brand Wordmark** — K3 Launcher logo now matches the website typography with a theme-adaptive accent dot.
-- **Cleaner Startup** — Eliminated the grey flash when opening the launcher so the themed loading screen appears immediately.
-- **Clearer Windowed vs Invisible Tabs** — Distinct color-coded tabs, active badge, editing banner, and one-click switch in Settings → Instances.
-- **Free Plan Limit** — Simultaneous accounts on the Free plan are now capped at 3 (unlimited with Pro).
+- **Roblox Website Check** — First-launch setup now confirms Roblox came from roblox.com (not Microsoft Store).
+- **Single Instance Guard** — Opening K3 Launcher again now focuses your existing window instead of launching a duplicate.
+- **Auto Clicker Visuals** — Distinct ON, actively clicking (pulsing cursor), and paused states across every theme.
+- **Preview Audio Icon** — Replaced Muted/Audio text in Invisible Preview with a compact icon synced to global mute.
+- **Unified PRO Badges** — Standardized PRO crown pills across all themes and added the 1 PC per key row in License.
 
 See the full release history in [CHANGELOG.md](CHANGELOG.md) or on [k3launcher.com/changelog](https://k3launcher.com/changelog).
 

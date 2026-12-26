@@ -3,6 +3,20 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.1.0] — 2026-12-26
+*Single Instance Guard, Roblox Check & UI Polish*
+
+- **Roblox Website Check** — First-launch setup now confirms Roblox came from roblox.com (not Microsoft Store).
+- **Single Instance Guard** — Opening K3 Launcher again now focuses your existing window instead of launching a duplicate.
+- **Auto Clicker Visuals** — Distinct ON, actively clicking (pulsing cursor), and paused states across every theme.
+- **Preview Audio Icon** — Replaced Muted/Audio text in Invisible Preview with a compact icon synced to global mute.
+- **Unified PRO Badges** — Standardized PRO crown pills across all themes and added the 1 PC per key row in License.
+
+- Installer: [`K3Launcher-Setup-1.1.0.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.0.exe)
+- SHA-256: `3235148443e76b79d544fbda11fabd080df833e5032779e914a2ef73252f95bc`
+
+---
+
 ## [1.0.9] — 2026-12-25
 *New Wordmark, Clearer Mode Tabs & Free Plan Cap*
 
