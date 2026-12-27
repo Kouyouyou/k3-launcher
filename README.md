@@ -6,17 +6,17 @@
 
 **Multi-account Roblox launcher for Windows built for 24/7 AFK Simulator farming.**
 
-[![Version](https://img.shields.io/badge/Version-v1.1.0-0057e7?style=flat-square)](https://k3launcher.com/download)
+[![Version](https://img.shields.io/badge/Version-v1.1.1-0057e7?style=flat-square)](https://k3launcher.com/download)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
-[![Size](https://img.shields.io/badge/Installer-15.7%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.1.0.exe)
+[![Size](https://img.shields.io/badge/Installer-16.9%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.1.1.exe)
 [![Languages](https://img.shields.io/badge/Languages-23-0057e7?style=flat-square)](https://k3launcher.com/)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UMWckf6YMG)
 
-[**Download v1.1.0**](https://k3launcher.com/dl/K3Launcher-Setup-1.1.0.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
+[**Download v1.1.1**](https://k3launcher.com/dl/K3Launcher-Setup-1.1.1.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
 
 <br />
 
-<img src="assets/banner.png" alt="K3 Launcher v1.1.0 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
+<img src="assets/banner.png" alt="K3 Launcher v1.1.1 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
 
 </div>
 
@@ -56,20 +56,20 @@
 - **Community Explorer:** Auto-join game groups and auto-like games across accounts.
 - **K3 Remote Mobile App:** Control your PC from iOS or Android (1-tap Launch, Instances, 5s Live Headless Preview, and Event Alerts).
 
-## Download & Verify (v1.1.0)
+## Download & Verify (v1.1.1)
 
 | File | Version | Platform | Size |
 | --- | --- | --- | --- |
-| [`K3Launcher-Setup-1.1.0.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.0.exe) | `v1.1.0` (`2026-12-26`) | Windows 10 / 11 (64-bit) | `15.7 MB` (no admin required) |
+| [`K3Launcher-Setup-1.1.1.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.1.exe) | `v1.1.1` (`2026-12-27`) | Windows 10 / 11 (64-bit) | `16.9 MB` (no admin required) |
 
 **SHA-256 Checksum:**
 ```text
-3235148443e76b79d544fbda11fabd080df833e5032779e914a2ef73252f95bc
+46f72e49285b8b0a58ac297c5c64930e1b28cbcbbc63c583c6495778bb4f623e
 ```
 
 Verify the downloaded installer in PowerShell:
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.1.0.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.1.1.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 > **Windows SmartScreen notice:** Beta installers are not yet commercially code-signed, so Windows may display a SmartScreen prompt. Confirm the SHA-256 hash matches above, then click **More info → Run anyway**.
@@ -83,13 +83,14 @@ Verify the downloaded installer in PowerShell:
 
 Full details: [Privacy Policy](https://k3launcher.com/privacy) · [Terms of Service](https://k3launcher.com/terms) · [Security Policy](SECURITY.md)
 
-## Latest Release — v1.1.0 (`2026-12-26`)
+## Latest Release — v1.1.1 (`2026-12-27`)
 
-- **Roblox Website Check** — First-launch setup now confirms Roblox came from roblox.com (not Microsoft Store).
-- **Single Instance Guard** — Opening K3 Launcher again now focuses your existing window instead of launching a duplicate.
-- **Auto Clicker Visuals** — Distinct ON, actively clicking (pulsing cursor), and paused states across every theme.
-- **Preview Audio Icon** — Replaced Muted/Audio text in Invisible Preview with a compact icon synced to global mute.
-- **Unified PRO Badges** — Standardized PRO crown pills across all themes and added the 1 PC per key row in License.
+- **Home Friends** — Home lists online and offline friends, with See All and last seen.
+- **Profile Inventory** — Inventory tab, worn items, and a rotatable 3D avatar.
+- **Favorite Friends** — Star friends to keep them first among online and offline friends.
+- **Launcher Window Size** — Settings can resize the K3 window, including maximized.
+- **Auto Clicker** — Hold mode, Mouse4/Mouse5, and the CPS bar now work reliably.
+- **Friend Last Seen** — Offline friends keep their real last-seen time.
 
 See the full release history in [CHANGELOG.md](CHANGELOG.md) or on [k3launcher.com/changelog](https://k3launcher.com/changelog).
 

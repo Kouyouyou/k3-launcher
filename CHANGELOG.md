@@ -3,6 +3,21 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.1.1] — 2026-12-27
+*Home Friends, Profile Inventory & 3D Avatar*
+
+- **Home Friends** — Home lists online and offline friends, with See All and last seen.
+- **Profile Inventory** — Inventory tab, worn items, and a rotatable 3D avatar.
+- **Favorite Friends** — Star friends to keep them first among online and offline friends.
+- **Launcher Window Size** — Settings can resize the K3 window, including maximized.
+- **Auto Clicker** — Hold mode, Mouse4/Mouse5, and the CPS bar now work reliably.
+- **Friend Last Seen** — Offline friends keep their real last-seen time.
+
+- Installer: [`K3Launcher-Setup-1.1.1.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.1.exe)
+- SHA-256: `46f72e49285b8b0a58ac297c5c64930e1b28cbcbbc63c583c6495778bb4f623e`
+
+---
+
 ## [1.1.0] — 2026-12-26
 *Single Instance Guard, Roblox Check & UI Polish*
 
