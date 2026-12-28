@@ -3,6 +3,21 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.1.2] — 2026-12-28
+*Session Timer, Shared Launch Options & Faster Mobile Preview*
+
+- **Account Session Timer** — Each account in Launch shows live playtime in its current game and resets when it leaves.
+- **Shared Launch & Server Options** — Unified Launch Options across tabs, plus free-slot and non-full server filters on Home & Charts (visible by default).
+- **Faster Mobile App & HD Preview** — Smoother adaptive sync, flicker-free captures, HD zoom, and quick Restart/Close in fullscreen.
+- **Game Names & Faster Tabs** — Game search bars now show game names, and tab switches skip redundant reloads.
+- **Free 3-Day Pro Trial** — Free users now see a Discord banner to claim their free 3-day Pro trial.
+- **23-Language Polish** — Completed missing UI labels, status alerts, and Discord presence text across all 23 languages.
+
+- Installer: [`K3Launcher-Setup-1.1.2.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.2.exe)
+- SHA-256: `e7224ba9f1e8c8dfdce8af71342decf960370a4bb39aa223d784ad1cbfb2d168`
+
+---
+
 ## [1.1.1] — 2026-12-27
 *Home Friends, Profile Inventory & 3D Avatar*
 
