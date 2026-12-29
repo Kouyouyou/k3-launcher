@@ -3,6 +3,21 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.1.3] — 2026-12-29
+*Lighter Performance, Smooth Cursor Lock & Share Button*
+
+- **Lighter Background & 3D Performance** — Faster startup, lower idle CPU and RAM usage, and lighter 3D avatar rendering.
+- **Smoother Cursor Lock & Dragging** — Fullscreen Roblox cursor lock no longer stutters, and dragging accounts to reorder feels smoother.
+- **Game Share Button & Unified Stars** — Copy any game's Roblox link from Game Details, with unified favorite/saved star icons everywhere.
+- **Auto Language Updates & Fixes** — Installed language packs refresh automatically after updates, with updated translations across languages.
+- **Discord Exit Cleanup & Keyboard Focus** — Closing K3 Launcher reliably clears Discord status, and popups keep keyboard focus cleanly.
+- **Code update** — General stability and reliability improvements.
+
+- Installer: [`K3Launcher-Setup-1.1.3.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.3.exe)
+- SHA-256: `a7120fd07e246a4b320f339b0052ffde463bf41e07f8ebc7637b39a3f52bddde`
+
+---
+
 ## [1.1.2] — 2026-12-28
 *Session Timer, Shared Launch Options & Faster Mobile Preview*
 
