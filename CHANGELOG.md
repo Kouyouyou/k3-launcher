@@ -3,6 +3,19 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.1.4] — 2026-12-30
+*Emoji Picker, 3D Avatar Quality & Multi-Monitor Fix*
+
+- **Full Emoji Picker in Friend Chat** — Button on the right with all 9 emoji categories.
+- **3D Avatar Quality & Smoothness** — Roblox-accurate colors and studio lighting, 3/4 view, crisp edges, and smoother lag-free rotation.
+- **Instant Outfit Avatar Sync** — Equipping an outfit now refreshes your profile picture, 2D avatar, and 3D avatar automatically.
+- **Multi-Monitor Maximized Fix** — Fixed K3 Launcher turning blank when restoring or moving maximized across monitors.
+
+- Installer: [`K3Launcher-Setup-1.1.4.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.4.exe)
+- SHA-256: `f5111265263d3bcd0091a36593878ad0e92302dd6a666559241a5840a65621be`
+
+---
+
 ## [1.1.3] — 2026-12-29
 *Lighter Performance, Smooth Cursor Lock & Share Button*
 

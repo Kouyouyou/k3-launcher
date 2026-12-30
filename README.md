@@ -6,17 +6,17 @@
 
 **Multi-account Roblox launcher for Windows built for 24/7 AFK Simulator farming.**
 
-[![Version](https://img.shields.io/badge/Version-v1.1.3-0057e7?style=flat-square)](https://k3launcher.com/download)
+[![Version](https://img.shields.io/badge/Version-v1.1.4-0057e7?style=flat-square)](https://k3launcher.com/download)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
-[![Size](https://img.shields.io/badge/Installer-17.1%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.1.3.exe)
+[![Size](https://img.shields.io/badge/Installer-17.1%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.1.4.exe)
 [![Languages](https://img.shields.io/badge/Languages-23-0057e7?style=flat-square)](https://k3launcher.com/)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UMWckf6YMG)
 
-[**Download v1.1.3**](https://k3launcher.com/dl/K3Launcher-Setup-1.1.3.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
+[**Download v1.1.4**](https://k3launcher.com/dl/K3Launcher-Setup-1.1.4.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
 
 <br />
 
-<img src="assets/banner.png" alt="K3 Launcher v1.1.3 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
+<img src="assets/banner.png" alt="K3 Launcher v1.1.4 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
 
 </div>
 
@@ -56,20 +56,20 @@
 - **Community Explorer:** Auto-join game groups and auto-like games across accounts.
 - **K3 Remote Mobile App:** Control your PC from iOS or Android (1-tap Launch, Instances, 5s Live Headless Preview, and Event Alerts).
 
-## Download & Verify (v1.1.3)
+## Download & Verify (v1.1.4)
 
 | File | Version | Platform | Size |
 | --- | --- | --- | --- |
-| [`K3Launcher-Setup-1.1.3.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.3.exe) | `v1.1.3` (`2026-12-29`) | Windows 10 / 11 (64-bit) | `17.1 MB` (no admin required) |
+| [`K3Launcher-Setup-1.1.4.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.4.exe) | `v1.1.4` (`2026-12-30`) | Windows 10 / 11 (64-bit) | `17.1 MB` (no admin required) |
 
 **SHA-256 Checksum:**
 ```text
-a7120fd07e246a4b320f339b0052ffde463bf41e07f8ebc7637b39a3f52bddde
+f5111265263d3bcd0091a36593878ad0e92302dd6a666559241a5840a65621be
 ```
 
 Verify the downloaded installer in PowerShell:
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.1.3.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.1.4.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 > **Windows SmartScreen notice:** Beta installers are not yet commercially code-signed, so Windows may display a SmartScreen prompt. Confirm the SHA-256 hash matches above, then click **More info → Run anyway**.
@@ -83,14 +83,12 @@ Verify the downloaded installer in PowerShell:
 
 Full details: [Privacy Policy](https://k3launcher.com/privacy) · [Terms of Service](https://k3launcher.com/terms) · [Security Policy](SECURITY.md)
 
-## Latest Release — v1.1.3 (`2026-12-29`)
+## Latest Release — v1.1.4 (`2026-12-30`)
 
-- **Lighter Background & 3D Performance** — Faster startup, lower idle CPU and RAM usage, and lighter 3D avatar rendering.
-- **Smoother Cursor Lock & Dragging** — Fullscreen Roblox cursor lock no longer stutters, and dragging accounts to reorder feels smoother.
-- **Game Share Button & Unified Stars** — Copy any game's Roblox link from Game Details, with unified favorite/saved star icons everywhere.
-- **Auto Language Updates & Fixes** — Installed language packs refresh automatically after updates, with updated translations across languages.
-- **Discord Exit Cleanup & Keyboard Focus** — Closing K3 Launcher reliably clears Discord status, and popups keep keyboard focus cleanly.
-- **Code update** — General stability and reliability improvements.
+- **Full Emoji Picker in Friend Chat** — Button on the right with all 9 emoji categories.
+- **3D Avatar Quality & Smoothness** — Roblox-accurate colors and studio lighting, 3/4 view, crisp edges, and smoother lag-free rotation.
+- **Instant Outfit Avatar Sync** — Equipping an outfit now refreshes your profile picture, 2D avatar, and 3D avatar automatically.
+- **Multi-Monitor Maximized Fix** — Fixed K3 Launcher turning blank when restoring or moving maximized across monitors.
 
 See the full release history in [CHANGELOG.md](CHANGELOG.md) or on [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
