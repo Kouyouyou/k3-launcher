@@ -6,17 +6,17 @@
 
 **Multi-account Roblox launcher for Windows built for 24/7 AFK Simulator farming.**
 
-[![Version](https://img.shields.io/badge/Version-v1.1.4-0057e7?style=flat-square)](https://k3launcher.com/download)
+[![Version](https://img.shields.io/badge/Version-v1.1.5-0057e7?style=flat-square)](https://k3launcher.com/download)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0f1b33?style=flat-square)](https://k3launcher.com/download)
-[![Size](https://img.shields.io/badge/Installer-17.1%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.1.4.exe)
+[![Size](https://img.shields.io/badge/Installer-17.3%20MB-334563?style=flat-square)](https://k3launcher.com/dl/K3Launcher-Setup-1.1.5.exe)
 [![Languages](https://img.shields.io/badge/Languages-23-0057e7?style=flat-square)](https://k3launcher.com/)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UMWckf6YMG)
 
-[**Download v1.1.4**](https://k3launcher.com/dl/K3Launcher-Setup-1.1.4.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
+[**Download v1.1.5**](https://k3launcher.com/dl/K3Launcher-Setup-1.1.5.exe) · [**Official Website**](https://k3launcher.com/) · [**Patch Notes**](https://k3launcher.com/changelog) · [**Discord**](https://discord.gg/UMWckf6YMG)
 
 <br />
 
-<img src="assets/banner.png" alt="K3 Launcher v1.1.4 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
+<img src="assets/banner.png" alt="K3 Launcher v1.1.5 showcase — Invisible Mode Preview, 4 Themes, K3 Remote" width="100%" />
 
 </div>
 
@@ -56,20 +56,20 @@
 - **Community Explorer:** Auto-join game groups and auto-like games across accounts.
 - **K3 Remote Mobile App:** Control your PC from iOS or Android (1-tap Launch, Instances, 5s Live Headless Preview, and Event Alerts).
 
-## Download & Verify (v1.1.4)
+## Download & Verify (v1.1.5)
 
 | File | Version | Platform | Size |
 | --- | --- | --- | --- |
-| [`K3Launcher-Setup-1.1.4.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.4.exe) | `v1.1.4` (`2026-12-30`) | Windows 10 / 11 (64-bit) | `17.1 MB` (no admin required) |
+| [`K3Launcher-Setup-1.1.5.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.5.exe) | `v1.1.5` (`2026-12-31`) | Windows 10 / 11 (64-bit) | `17.3 MB` (no admin required) |
 
 **SHA-256 Checksum:**
 ```text
-f5111265263d3bcd0091a36593878ad0e92302dd6a666559241a5840a65621be
+537cb46d622303a351bfcfc3c42d83d111530cd0a75afec62abf0fb7c4bcd01d
 ```
 
 Verify the downloaded installer in PowerShell:
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.1.4.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.1.5.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 > **Windows SmartScreen notice:** Beta installers are not yet commercially code-signed, so Windows may display a SmartScreen prompt. Confirm the SHA-256 hash matches above, then click **More info → Run anyway**.
@@ -83,12 +83,14 @@ Verify the downloaded installer in PowerShell:
 
 Full details: [Privacy Policy](https://k3launcher.com/privacy) · [Terms of Service](https://k3launcher.com/terms) · [Security Policy](SECURITY.md)
 
-## Latest Release — v1.1.4 (`2026-12-30`)
+## Latest Release — v1.1.5 (`2026-12-31`)
 
-- **Full Emoji Picker in Friend Chat** — Button on the right with all 9 emoji categories.
-- **3D Avatar Quality & Smoothness** — Roblox-accurate colors and studio lighting, 3/4 view, crisp edges, and smoother lag-free rotation.
-- **Instant Outfit Avatar Sync** — Equipping an outfit now refreshes your profile picture, 2D avatar, and 3D avatar automatically.
-- **Multi-Monitor Maximized Fix** — Fixed K3 Launcher turning blank when restoring or moving maximized across monitors.
+- **Server Hop & Full Server Queue** — Hop active accounts into a fresh open server in 1 click, or queue full public servers to auto-join when slots open.
+- **Periodic Auto-Restart & Smart Alerts** — Auto-restart AFK accounts every 4–24h, plus alerts for repeated disconnects, expired sessions, or high RAM.
+- **Statistics, Robux & Session Health** — New Stats Dashboard with playtime & top games, live Robux overview, and account health checks.
+- **Streamer Mode** — Clean privacy redaction with granular switches and one-click sound & notification mute in Settings.
+- **240 FPS Cap & Smart RAM Limit** — Windowed FPS cap extended to 240 FPS, unified smart RAM auto-trim for Invisible Mode, and stricter Free 3-account limit.
+- **Sleek Auto-Updater & Discord Version** — Dark K3 update progress bar with automatic startup updates, plus your K3 version on Discord status.
 
 See the full release history in [CHANGELOG.md](CHANGELOG.md) or on [k3launcher.com/changelog](https://k3launcher.com/changelog).
 

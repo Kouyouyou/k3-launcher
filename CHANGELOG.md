@@ -3,6 +3,21 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.1.5] — 2026-12-31
+*Server Hop, Stats Dashboard, Streamer Mode & Auto-Restart*
+
+- **Server Hop & Full Server Queue** — Hop active accounts into a fresh open server in 1 click, or queue full public servers to auto-join when slots open.
+- **Periodic Auto-Restart & Smart Alerts** — Auto-restart AFK accounts every 4–24h, plus alerts for repeated disconnects, expired sessions, or high RAM.
+- **Statistics, Robux & Session Health** — New Stats Dashboard with playtime & top games, live Robux overview, and account health checks.
+- **Streamer Mode** — Clean privacy redaction with granular switches and one-click sound & notification mute in Settings.
+- **240 FPS Cap & Smart RAM Limit** — Windowed FPS cap extended to 240 FPS, unified smart RAM auto-trim for Invisible Mode, and stricter Free 3-account limit.
+- **Sleek Auto-Updater & Discord Version** — Dark K3 update progress bar with automatic startup updates, plus your K3 version on Discord status.
+
+- Installer: [`K3Launcher-Setup-1.1.5.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.5.exe)
+- SHA-256: `537cb46d622303a351bfcfc3c42d83d111530cd0a75afec62abf0fb7c4bcd01d`
+
+---
+
 ## [1.1.4] — 2026-12-30
 *Emoji Picker, 3D Avatar Quality & Multi-Monitor Fix*
 
