@@ -3,6 +3,20 @@
 All notable player-facing changes to **K3 Launcher** are documented here.
 For localized patch notes across all languages, visit [k3launcher.com/changelog](https://k3launcher.com/changelog).
 
+## [1.1.6] — 2027-01-02
+*Faster Startup, Smoother 3D & Stability Update*
+
+- **Update Loading Screen** — Fixed sizing and alignment on the K3 Launcher update progress screen.
+- **Friends Profile Link** — Clicking a friend's display name now opens their profile directly.
+- **Faster Startup & Lighter Long Sessions** — Smoother startup, lower background memory usage over long AFK sessions, and cleaner 3D avatar memory handling.
+- **Smoother Arabic Startup & Navigation** — Instant right-to-left startup for Arabic users, better keyboard focus in the Statistics Dashboard, and reliable mobile Smart Alerts.
+- **Code update** — General stability and reliability improvements.
+
+- Installer: [`K3Launcher-Setup-1.1.6.exe`](https://k3launcher.com/dl/K3Launcher-Setup-1.1.6.exe)
+- SHA-256: `43cba2e178fa66cc2566a7b6a757f9cdf83fe8a725078b24bd4bd1fe109e2fcd`
+
+---
+
 ## [1.1.5] — 2026-12-31
 *Server Hop, Stats Dashboard, Streamer Mode & Auto-Restart*
 

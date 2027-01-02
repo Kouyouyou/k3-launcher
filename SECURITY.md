@@ -6,24 +6,24 @@ Only the latest public release receives security fixes and updates:
 
 | Version | Supported |
 | --- | --- |
-| `1.1.x` (latest: `1.1.5`) | Yes |
+| `1.1.x` (latest: `1.1.6`) | Yes |
 | Older builds | No — please update in K3 Launcher or from [k3launcher.com/download](https://k3launcher.com/download) |
 
 ## Verifying Downloads
 
 Only download K3 Launcher from official sources:
 - Website: [https://k3launcher.com/download](https://k3launcher.com/download)
-- Direct installer (`v1.1.5`): `https://k3launcher.com/dl/K3Launcher-Setup-1.1.5.exe`
+- Direct installer (`v1.1.6`): `https://k3launcher.com/dl/K3Launcher-Setup-1.1.6.exe`
 
 Always verify the SHA-256 checksum in PowerShell before running an installer:
 
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.1.5.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\K3Launcher-Setup-1.1.6.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
-Expected hash for `v1.1.5`:
+Expected hash for `v1.1.6`:
 ```text
-537cb46d622303a351bfcfc3c42d83d111530cd0a75afec62abf0fb7c4bcd01d
+43cba2e178fa66cc2566a7b6a757f9cdf83fe8a725078b24bd4bd1fe109e2fcd
 ```
 
 ## Reporting a Vulnerability
