@@ -41,20 +41,21 @@
 ## Features
 
 ### Core Features (Free Beta — No Card Required)
-- **Multi-Instance:** Launch and manage multiple Roblox accounts at the same time from one clean window, with drag-and-drop reordering and editable presets.
+- **Multi-Instance:** Launch and manage up to 3 Roblox accounts at the same time (Free plan; unlimited with Pro) from one clean window, with drag-and-drop reordering and editable presets.
 - **Built-in Auto Clicker:** Up to 30 CPS (33 ms minimum interval), quick presets (Fast, Natural, Hold, Slow), random timing variation, single/double/hold clicks, fixed `(X, Y)` coordinate picking, Roblox-only safety auto-pause, and a customizable global hotkey (including Mouse4/Mouse5).
-- **Fast Server Finder:** Filter low-ping empty servers, open encrypted private server links, and regroup all alts into one server in 1 click (**Auto-Regroup**).
-- **Windowed Performance Controls:** Per-account FPS cap, graphics level, window size, audio controls (mute / 0–10 / Main only), and CPU limits.
-- **Social & Profile:** Playtime statistics, live friends list, auto-add alts, clickable profile badges, upcoming **Event countdowns**, and in-app **Friends Chat**.
+- **Fast Server Finder, Server Hop & Full Server Queue:** Filter low-ping empty servers, hop active accounts to a fresh open server in 1 click, queue full public servers to auto-join when slots open, open encrypted private server links, and regroup all alts into one server in 1 click (**Auto-Regroup**).
+- **Windowed Performance Controls:** Per-account FPS cap (up to 240 FPS), graphics level, window size, and audio controls (mute / 0–10 / Main only).
+- **Statistics, Robux, Streamer Mode & Social:** Statistics Dashboard (playtime, AFK time, top games), live Robux & session health overview, Discord-style **Streamer Mode**, live friends list, auto-add alts, clickable profile badges, upcoming **Event countdowns**, and in-app **Friends Chat**.
 - **Themes & Languages:** 4 built-in themes (*Default*, *Linear Dark*, *Hum*, *Matcha Paper*) and **23 languages** with right-to-left support for Arabic.
-- **Discord Rich Presence:** Show live K3 status with clickable Discord and Website buttons (can be turned off in Settings).
+- **Discord Rich Presence:** Show live K3 status & version with clickable Discord and Website buttons (can be turned off in Settings).
 
 ### Pro Automation (Launching Soon)
 - **Invisible Mode (Headless):** Run Roblox alts hidden and muted off-screen with `0.1s` LIVE snapshots inside K3 — measured up to **3.7x lighter** on CPU and RAM than visible Roblox windows (4 sessions capped at 30 FPS; savings vary by game and PC).
-- **Anti-Kick & Auto-Rejoin:** Stops inactivity kicks and automatically reconnects instances after a crash or disconnect.
-- **RAM Limit Enforcement:** Keep memory usage under control per instance.
+- **Anti-Kick, Auto-Rejoin & Periodic Auto-Restart:** Stops inactivity kicks, automatically reconnects instances after a crash or disconnect, and optionally restarts long AFK sessions every 4–24 hours.
+- **Processor Saver (CPU) & Smart Invisible RAM Limit:** Per-account CPU limits and unified smart RAM auto-trim for Invisible Mode.
+- **Smart Alerts:** Automated alerts for repeated disconnects, expired sessions, or high PC RAM.
 - **Community Explorer:** Auto-join game groups and auto-like games across accounts.
-- **K3 Remote Mobile App:** Control your PC from iOS or Android (1-tap Launch, Instances, 5s Live Headless Preview, and Event Alerts).
+- **K3 Remote Mobile App:** Control your PC from iOS or Android (1-tap Launch, Instances, 5s Live Headless Preview, Smart Alerts, and Event Alerts).
 
 ## Download & Verify (v1.1.5)
 
